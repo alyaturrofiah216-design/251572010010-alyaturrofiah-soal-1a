@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NAMA: "Alyatur Rofiah"
+        NIM: "251572010010"
+        PRODI: "Sistem Informasi"
+        KAMPUS: "STMIK Tazkia"
+        MINAT: "Cloud Computing dan DevOps"
+        ALASAN: "Saya memilih IT karena teknologi berkembang sangat cepat dan saya ingin menjadi bagian dari masa depan digital yang solutif."
+        CITA: "menjadi pramugari KAI yang profesional dan ramah,serta mampu memanfaatkan keilmuan sistem informasi untuk mendukung digitalisasi pelayanan penumpang."
+    container_name: alya_profile_container
+    ports:
+      - "8101:80"
+    restart: unless-stopped
